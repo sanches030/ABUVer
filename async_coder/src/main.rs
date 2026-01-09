@@ -7,6 +7,6 @@ fn n_elements<T>(a: &[T]) -> usize {
 
 fn main() {
     let v = vec![10, 20, 30, 40];
-    println!("Number of elements: {}", n_elements(&v));
+    println!("Number of elements: :) {}", n_elements(&v));
 }
 
